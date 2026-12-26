@@ -9,4 +9,4 @@
 
 相片只喺手機／電腦瀏覽器入面處理，唔會上載去任何地方。
 
-使用：https://fungny-commits.github.io/photo4r/
+使用：https://moyu-maker.github.io/photo4r/
