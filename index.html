@@ -5,6 +5,11 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
 <meta name="theme-color" content="#f5f5f7">
 <title>Photo4R</title>
+<link rel="icon" type="image/png" sizes="64x64" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Photo4R">
 <style>
 *{box-sizing:border-box}
 html,body{margin:0;padding:0;width:100%;min-height:100%;background:#f5f5f7;color:#111;font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC",sans-serif}
@@ -91,7 +96,7 @@ h1{text-align:center;font-size:31px;margin:24px 0 6px}.version{font-size:13px;co
 <div class="app">
 
 <section id="home">
-<h1>Photo4R</h1><div class="sub">4R 相片排版工具</div><div class="version">Web v1.13.1</div>
+<h1>Photo4R</h1><div class="sub">4R 相片排版工具</div><div class="version">Web v1.13.2</div>
 <div class="homeBtns">
 <a id="btn1" class="homeButton" href="#picker1"><svg viewBox="0 0 40 60" aria-hidden="true"><rect x=".75" y=".75" width="38.5" height="58.5" rx="3" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="4.0" y="4.0" width="32.0" height="50.0" rx="1.5" fill="currentColor" opacity=".85"/></svg><span>1 張相</span></a>
 <a id="btn2" class="homeButton" href="#picker2"><svg viewBox="0 0 40 60" aria-hidden="true"><rect x=".75" y=".75" width="38.5" height="58.5" rx="3" fill="none" stroke="currentColor" stroke-width="1.5"/><rect x="4.0" y="4.0" width="32.0" height="24.0" rx="1.5" fill="currentColor" opacity=".85"/><rect x="4.0" y="30.0" width="32.0" height="24.0" rx="1.5" fill="currentColor" opacity=".85"/></svg><span>2 張相</span></a>
@@ -594,7 +599,7 @@ $("doPrintBtn").onclick=doPrint;
 $("backPrint").onclick=()=>location.hash="editorPage";
 
 // Auto-update: home-screen web apps keep an old cached copy, so check for a newer version.
-const APP_VERSION="1.13.1";
+const APP_VERSION="1.13.2";
 let lastUpdateCheck=0;
 async function checkForUpdate(){
  if(Date.now()-lastUpdateCheck<30000)return;
